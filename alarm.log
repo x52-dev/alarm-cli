@@ -1,0 +1,8 @@
+WARNING: You are using pip version 21.2.4; however, version 26.0.1 is available.
+You should consider upgrading via the '/Users/ankit/alarm/.venv/bin/python3 -m pip install --upgrade pip' command.
+2026-07-14 17:48:14 | INFO     | Smart Resolver: Auto-adjusted to 17:49 Local.
+2026-07-14 17:48:14 | INFO     | Sleeping for 45 seconds...
+2026-07-14 17:49:00 | INFO     | ALARM TRIGGERED: Stand Up
+2026-07-14 17:49:14 | INFO     | Alarm lifecycle complete.
+pygame 2.5.2 (SDL 2.28.3, Python 3.9.6)
+Hello from the pygame community. https://www.pygame.org/contribute.html
